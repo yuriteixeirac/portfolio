@@ -12,9 +12,9 @@
     <header>
         <nav>
             <ul>
-                <li><a href="#">Início</a></li>
-                <li><a href="#sobre-mim">Sobre <span id="remove-on-mobile">mim</span></a></li>
+                <li><a href="#projetos">Projetos</a></li>
                 <li><a href="#experiencia">Experiência</a></li>
+                <li><a href="#sobre-mim">Sobre</a></li>
                 <li><a href="#cta">Contato</a></li>
             </ul>
         </nav>
@@ -25,95 +25,225 @@
             <div id="info">
                 <div>
                     <h1>Yuri Teixeira</h1>
-                    <p>Desenvolvedor full-stack</p>
+                    <p class="cargo">Desenvolvedor full-stack</p>
                 </div>
-                <p>Trazendo <span class="inline-bold">visibilidade digital</span> e soluções práticas para ampliar o seu negócio.</p>
+                <p class="hero-frase">Transformo processos manuais em sistemas web e automações.</p>
+                <p class="hero-stack">Python · TypeScript · NestJS · Flask · PostgreSQL · Docker</p>
             </div>
-            <a href="assets/cv/yuriteixeira-cv.pdf" download class="botao">Baixar CV</a>
+            <div class="hero-acoes">
+                <a href="https://wa.me/5584987864075?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." class="botao" target="_blank" rel="noopener noreferrer">Falar sobre um projeto</a>
+                <a href="assets/cv/curriculo-yuri.pdf" download class="botao secundario">Baixar currículo</a>
+            </div>
         </div>
         <div id="visual">
             <img src="assets/imgs/hero.jpeg" alt="">
         </div>
     </main>
 
-    <section id="sobre-mim">
-        <div id="intro">
-            <h1>Sobre mim</h1>
-            <div id="content">
-                <p>Sou um desenvolvedor e ajudo negócios e equipes a resolverem problemas reais, através de sistemas feitos sob medida para sua operação, e automações que cortam seu trabalho manual.</p>
+    <section id="projetos">
+        <h2>Projetos selecionados</h2>
+        <div id="project-entries">
+            <article class="project-card">
+                <a href="https://github.com/yuriteixeirac/strela" target="_blank" rel="noopener noreferrer">
+                    <div class="project-cover cover-escuro" aria-hidden="true">
+                        <span class="cover-numero">01</span>
+                        <span class="cover-nome">strela</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-meta">Freelance · em andamento</p>
+                        <h3 class="project-title">strela</h3>
+                        <p class="project-resumo">Gestão de cobranças para pequenos negócios que ainda controlam mensalidades em papel.</p>
+                        <p class="project-desc">Desenvolvo a API em NestJS com PostgreSQL, autenticação JWT, validação por DTOs, Redis e testes em Jest. Integrações com Mercado Pago (Pix e cartão) e Evolution API (WhatsApp), com ambiente Docker e deploy na Vercel e no Supabase.</p>
+                        <ul class="tags" aria-label="Tecnologias do strela">
+                            <li>TypeScript</li>
+                            <li>NestJS</li>
+                            <li>PostgreSQL</li>
+                            <li>Redis</li>
+                            <li>Docker</li>
+                        </ul>
+                        <span class="project-link">Ver código no GitHub <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </article>
 
-                <p>Sou estudante de Informática no IFRN e já apliquei o que aprendi em projetos reais: de plataformas institucionais a sistemas de gestão para clínicas. Trabalho direto, sem burocracia de agência. Você fala comigo, nós entendemos o problema juntos, e a solução sai do papel.</p>
+            <article class="project-card">
+                <a href="https://github.com/yuriteixeirac/notifica-backend" target="_blank" rel="noopener noreferrer">
+                    <div class="project-cover cover-claro" aria-hidden="true">
+                        <span class="cover-numero">02</span>
+                        <span class="cover-nome">notIFica</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-meta">Projeto em equipe · premiado</p>
+                        <h3 class="project-title">notIFica</h3>
+                        <p class="project-resumo">Plataforma de comunicação acadêmica do IFRN Ceará-Mirim, premiada com medalha de ouro em Inovação na Feira de Ciências do ISD (2026).</p>
+                        <p class="project-desc">Desenvolvi e documentei o back-end em Python e Flask, com APIs REST para publicação, autenticação via SUAP e gestão de conteúdo. Automatizei a coleta em quatro portais externos com processamento assíncrono e implementei moderação e validação de conteúdo com apoio de modelos de IA.</p>
+                        <ul class="tags" aria-label="Tecnologias do notIFica">
+                            <li>Python</li>
+                            <li>Flask</li>
+                            <li>PostgreSQL</li>
+                            <li>Docker</li>
+                        </ul>
+                        <span class="project-link">Ver código no GitHub <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card">
+                <a href="https://github.com/yuriteixeirac/odonto-ms" target="_blank" rel="noopener noreferrer">
+                    <div class="project-cover cover-cinza" aria-hidden="true">
+                        <span class="cover-numero">03</span>
+                        <span class="cover-nome">OdontoMS</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-meta">Projeto acadêmico · código público</p>
+                        <h3 class="project-title">OdontoMS</h3>
+                        <p class="project-resumo">Sistema de gestão para clínicas odontológicas de pequeno e médio porte, com agendamento, controle financeiro e automação de lembretes por WhatsApp.</p>
+                        <p class="project-desc">Projeto voltado a reduzir o trabalho manual no dia a dia da clínica.</p>
+                        <span class="project-link">Ver código no GitHub <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card">
+                <a href="https://github.com/yuriteixeirac/laika" target="_blank" rel="noopener noreferrer">
+                    <div class="project-cover cover-escuro" aria-hidden="true">
+                        <span class="cover-numero">04</span>
+                        <span class="cover-nome">Laika</span>
+                    </div>
+                    <div class="project-info">
+                        <p class="project-meta">Projeto experimental · código público</p>
+                        <h3 class="project-title">Laika</h3>
+                        <p class="project-resumo">Assistente de estudos com RAG sobre a bibliografia do curso técnico em informática do IFRN Ceará-Mirim.</p>
+                        <p class="project-desc">A API responde usando apenas os PDFs ingeridos, com citação de documento e página. Foi construída com FastAPI, PostgreSQL com pgvector, SQLAlchemy assíncrono e DeepSeek API, com autenticação OAuth2 via SUAP.</p>
+                        <ul class="tags" aria-label="Tecnologias do Laika">
+                            <li>Python</li>
+                            <li>FastAPI</li>
+                            <li>PostgreSQL/pgvector</li>
+                            <li>SQLAlchemy</li>
+                            <li>DeepSeek API</li>
+                        </ul>
+                        <span class="project-link">Ver código no GitHub <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </article>
+        </div>
+
+        <a id="ver-mais-projetos" href="https://github.com/yuriteixeirac" target="_blank" rel="noopener noreferrer">Ver mais projetos no GitHub <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section id="experiencia">
+        <h2>Experiência</h2>
+        <div id="xp-entries">
+            <div class="xp-entry">
+                <div class="xp-info">
+                    <div class="xp-title">
+                        <h3>Estagiário de Desenvolvimento</h3>
+                        <p class="xp-data">mar–set 2026</p>
+                    </div>
+                    <p class="xp-at">Braso Soluções Tecnológicas · Estágio</p>
+                </div>
+                <ul class="xp-desc">
+                    <li>Automatizei a migração de aproximadamente 5.000 posts de sistemas legados para WordPress com Python, reduzindo a transferência manual de dados.</li>
+                    <li>Desenvolvi e mantive temas, plugins e integrações em PHP em equipe, com Git no fluxo de desenvolvimento.</li>
+                    <li>Atuei junto a clientes na identificação e no monitoramento de falhas em produção e homologação, usando logs e métricas para orientar correções.</li>
+                </ul>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="xp-entry">
+                <div class="xp-info">
+                    <div class="xp-title">
+                        <h3>Monitor de Laboratório de Informática</h3>
+                        <p class="xp-data">jun 2025–jan 2026</p>
+                    </div>
+                    <p class="xp-at">IFRN · Bolsa</p>
+                </div>
+                <ul class="xp-desc">
+                    <li>Mantive mais de 50 computadores em dois laboratórios, com manutenção preventiva e corretiva.</li>
+                    <li>Orientei alunos em lógica de programação, desenvolvimento de software e boas práticas de código.</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <section id="experiencia">
-        <h2>Projetos</h2>
-        <div id="project-entries">
-            <article class="project-card">
-                <a href="https://github.com/yuriteixeirac/notifica" target="_blank">
-                    <img src="https://placehold.co/550x350" alt="notIFica">
-                    <div class="project-info">
-                        <h3 class="project-title">notIFica</h3>
-                        <p class="project-desc">Uma plataforma digital para setor comunicativo do campus IFRN Ceará-Mirim mediante a proibição dos celulares.</p>
-                    </div>
-                </a>
+    <section id="servicos">
+        <h2>Serviços</h2>
+        <div class="servicos-grid">
+            <article class="servico">
+                <span class="servico-numero">01</span>
+                <h3>Desenvolvimento de produto web</h3>
+                <p>Transformo uma regra de negócio em um sistema completo: cadastros, cobranças recorrentes, painéis e autenticação.</p>
+                <p class="servico-exemplo">Exemplo: strela</p>
             </article>
 
-            <article class="project-card">
-                <a href="https://github.com/yuriteixeirac/odonto-ms" target="_blank">
-                    <img src="https://placehold.co/550x350" alt="OdontoMS">
-                    <div class="project-info">
-                        <h3 class="project-title">OdontoMS</h3>
-                        <p class="project-desc">Sistema para gerenciamento de clínicas e automação de lembretes por WhatsApp, reduzindo trabalho manual.</p>
-                    </div>
-                </a>
+            <article class="servico">
+                <span class="servico-numero">02</span>
+                <h3>Automação e integrações</h3>
+                <p>Crio scripts de migração, coleta automática de dados e integrações com WhatsApp, Pix e cartão.</p>
+                <p class="servico-exemplo">Exemplos: Braso, strela e notIFica</p>
             </article>
+        </div>
+        <p class="servicos-cta">Tem um processo manual ou uma ideia de produto? <a href="https://wa.me/5584987864075?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">Me chama no WhatsApp <span aria-hidden="true">→</span></a></p>
+    </section>
 
-            <article class="project-card">
-                <a href="https://github.com/yuriteixeirac/laika" target="_blank">
-                    <img src="https://placehold.co/550x350" alt="Laika">
-                    <div class="project-info">
-                        <h3 class="project-title">Laika</h3>
-                        <p class="project-desc">Uma API de gerenciamento de sessão e interação com um banco de documentos e agente de IA auxiliador em estudos.</p>
-                    </div>
-                </a>
-            </article>
-
-            <a id="veja-mais" href="https://github.com/yuriteixeirac" target="_blank">
-                <div>
-                    <p>Veja mais no GitHub!</p>
-                    <p>+</p>
-                </div>
-            </a>
+    <section id="sobre-mim">
+        <h2>Sobre mim</h2>
+        <div id="content">
+            <p>Sou desenvolvedor full-stack e ajudo negócios e equipes a resolver problemas reais com sistemas web sob medida e automações que reduzem trabalho manual.</p>
+            <p>Estou em formação no curso Técnico em Informática do IFRN, com conclusão prevista para dezembro de 2027, e já apliquei o que aprendi em projetos reais, da migração de conteúdo em WordPress a sistemas de gestão e automações. Trabalho direto, sem burocracia de agência: você fala comigo, entendemos o problema juntos e a solução sai do papel.</p>
         </div>
 
-        <div id="xp-wrapper">
-            <h2>Experiência</h2>
-            <div id="xp-entries">
-                <div class="xp-entry">
-                    <div class="xp-info">
-                        <div class="xp-title">
-                            <p>Desenvolvedor web</p>
-                            <p class="xp-data">mar - set 2026</p>
-                        </div>
-                        <p class="xp-at">Braso Soluções Tecnológicas · Estágio</p>
-                    </div>
-                    <p class="xp-desc">Desenvolvi e mantive aplicações WordPress para o governo — temas, plugins personalizados e integrações. Criei scripts para automatizar migração de conteúdo, reduzindo trabalho manual da equipe. Trabalhei em conjunto com desenvolvedores e clientes usando metodologias ágeis, além de prestar suporte técnico direto.</p>
-                </div>
+        <dl class="sobre-info">
+            <div>
+                <dt>Formação</dt>
+                <dd>Técnico em Informática — Ensino Médio Integrado, IFRN · conclusão em dez. 2027</dd>
+            </div>
+            <div>
+                <dt>Idiomas</dt>
+                <dd>Português nativo · Inglês C2 (EFSET 2025)</dd>
+            </div>
+        </dl>
 
-                <div class="divider"></div>
-
-                <div class="xp-entry">
-                    <div class="xp-info">
-                        <div class="xp-title">
-                            <p>Tutor de Laboratório</p>
-                            <p class="xp-data">jun 2025 - feb 2026</p>
-                        </div>
-                        <p class="xp-at">IFRN · Bolsa</p>
-                    </div>
-                    <p class="xp-desc">Atuei como tutor nos laboratórios de informática, apoiando estudantes no aprendizado da lógica de programação, desenvolvimento de software e boas práticas de código. Também fui responsável pela manutenção preventiva e corretiva nos computadores.</p>
-                </div>
+        <div class="stack-grupos">
+            <div class="stack-grupo">
+                <h3>Linguagens e back-end</h3>
+                <ul class="tags">
+                    <li>Python</li>
+                    <li>TypeScript</li>
+                    <li>JavaScript</li>
+                    <li>SQL</li>
+                    <li>NestJS</li>
+                    <li>Flask</li>
+                    <li>FastAPI</li>
+                    <li>Node.js</li>
+                    <li>APIs REST</li>
+                </ul>
+            </div>
+            <div class="stack-grupo">
+                <h3>Dados e integrações</h3>
+                <ul class="tags">
+                    <li>PostgreSQL</li>
+                    <li>MySQL/MariaDB</li>
+                    <li>SQLite</li>
+                    <li>OAuth</li>
+                    <li>Mercado Pago</li>
+                    <li>Evolution API (WhatsApp)</li>
+                </ul>
+            </div>
+            <div class="stack-grupo">
+                <h3>Automação, IA e ferramentas</h3>
+                <ul class="tags">
+                    <li>BeautifulSoup</li>
+                    <li>APIs de LLM</li>
+                    <li>RAG</li>
+                    <li>Docker</li>
+                    <li>Git</li>
+                    <li>Linux</li>
+                    <li>Vercel</li>
+		    <li>Azure</li>
+                    <li>Supabase</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -121,32 +251,29 @@
     <section id="cta">
         <img id="cafe-cta" src="assets/imgs/cta.png" alt="">
         <div id="cta-footline">
-            <h1>Me fale sobre seu negócio!</h1>
+            <h2>Vamos conversar?</h2>
             <div id="cta-paragraph">
-                <p>Resposta rápida e sem compromisso.</p>
-                <p>Vou entender do que você precisa e como posso te ajudar.</p>
+                <p>Tem um processo manual para resolver ou uma vaga em aberto?</p>
+                <p>Me chama e me conte o que você precisa.</p>
             </div>
         </div>
-        <a href="https://wa.me/5584987864075?text=Olá! Vi seu portfólio e me interessei pelos projetos." class="botao" target="_blank">Chamar no WhatsApp</a>
+        <a href="https://wa.me/5584987864075?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." class="botao" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a>
+        <p id="cta-secundario">Para recrutadores: <a href="assets/cv/curriculo-yuri.pdf" download>baixar currículo</a> · <a href="https://linkedin.com/in/yuriteixeirac" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="mailto:yuriteixeirac@proton.me">e-mail</a></p>
     </section>
 
     <footer>
         <div id="footer-cols">
             <div class="footer-socials">
-                <a href="https://github.com/yuriteixeirac" target="_blank">
-                    <i class="ti ti-brand-github"></i>
+                <a href="https://github.com/yuriteixeirac" target="_blank" rel="noopener noreferrer">
+                    <i class="ti ti-brand-github" aria-hidden="true"></i>
                     github.com/yuriteixeirac
                 </a>
-                <a href="https://linkedin.com/in/yuriteixeirac" target="_blank">
-                    <i class="ti ti-brand-linkedin"></i>
+                <a href="https://linkedin.com/in/yuriteixeirac" target="_blank" rel="noopener noreferrer">
+                    <i class="ti ti-brand-linkedin" aria-hidden="true"></i>
                     linkedin.com/in/yuriteixeirac
                 </a>
-                <a href="https://instagram.com/yuri.teixeirac" target="_blank">
-                    <i class="ti ti-brand-instagram"></i>
-                    @yuri.teixeirac
-                </a>
                 <a href="mailto:yuriteixeirac@proton.me">
-                    <i class="ti ti-mail"></i>
+                    <i class="ti ti-mail" aria-hidden="true"></i>
                     yuriteixeirac@proton.me
                 </a>
             </div>
